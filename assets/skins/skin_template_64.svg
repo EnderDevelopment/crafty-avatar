@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="640" height="640" shape-rendering="crispEdges">
+  <!-- Minecraft 64x64 skin texture, exact UV regions, pixel = SVG unit -->
+  <!-- region helper grid -->
+  <rect x="0" y="0" width="64" height="64" fill="#1E1E28"/>
+
+  <!-- HEAD: TOP(8,0) BOTTOM(16,0) RIGHT(0,8) FRONT(8,8) LEFT(16,8) BACK(24,8) -->
+  <rect x="8" y="0" width="8" height="8" fill="#7A4A2B"/>
+  <rect x="16" y="0" width="8" height="8" fill="#5C3A22"/>
+  <rect x="0" y="8" width="8" height="8" fill="#663F25"/>
+  <rect x="8" y="8" width="8" height="8" fill="#B07B50"/>
+  <rect x="16" y="8" width="8" height="8" fill="#663F25"/>
+  <rect x="24" y="8" width="8" height="8" fill="#7A4A2B"/>
+
+  <!-- HAT OVERLAY: TOP(40,0) BOTTOM(48,0) RIGHT(32,8) FRONT(40,8) LEFT(48,8) BACK(56,8) -->
+  <rect x="40" y="0" width="8" height="8" fill="#4A4A5E"/>
+  <rect x="48" y="0" width="8" height="8" fill="#3A3A4A"/>
+  <rect x="32" y="8" width="8" height="8" fill="#414150"/>
+  <rect x="40" y="8" width="8" height="8" fill="#5A5A70"/>
+  <rect x="48" y="8" width="8" height="8" fill="#414150"/>
+  <rect x="56" y="8" width="8" height="8" fill="#4A4A5E"/>
+
+  <!-- BODY: TOP(20,16) BOTTOM(28,16) RIGHT(16,20) FRONT(20,20) LEFT(28,20) BACK(32,20) -->
+  <rect x="20" y="16" width="8" height="4" fill="#0F5F6B"/>
+  <rect x="28" y="16" width="8" height="4" fill="#0B4A54"/>
+  <rect x="16" y="20" width="4" height="12" fill="#0C545F"/>
+  <rect x="20" y="20" width="8" height="12" fill="#128896"/>
+  <rect x="28" y="20" width="4" height="12" fill="#0C545F"/>
+  <rect x="32" y="20" width="8" height="12" fill="#0F5F6B"/>
+
+  <!-- RIGHT ARM: TOP(44,16) BOTTOM(48,16) RIGHT(40,20) FRONT(44,20) LEFT(48,20) BACK(52,20) -->
+  <rect x="44" y="16" width="4" height="4" fill="#6B4526"/>
+  <rect x="48" y="16" width="4" height="4" fill="#523318"/>
+  <rect x="40" y="20" width="4" height="12" fill="#5E3C20"/>
+  <rect x="44" y="20" width="4" height="12" fill="#9C6B3C"/>
+  <rect x="48" y="20" width="4" height="12" fill="#5E3C20"/>
+  <rect x="52" y="20" width="4" height="12" fill="#6B4526"/>
+
+  <!-- RIGHT LEG: TOP(4,16) BOTTOM(8,16) RIGHT(0,20) FRONT(4,20) LEFT(8,20) BACK(12,20) -->
+  <rect x="4" y="16" width="4" height="4" fill="#2A2A50"/>
+  <rect x="8" y="16" width="4" height="4" fill="#1F1F3C"/>
+  <rect x="0" y="20" width="4" height="12" fill="#232345"/>
+  <rect x="4" y="20" width="4" height="12" fill="#3A3A6E"/>
+  <rect x="8" y="20" width="4" height="12" fill="#232345"/>
+  <rect x="12" y="20" width="4" height="12" fill="#2A2A50"/>
+
+  <!-- LEFT LEG: TOP(20,32) BOTTOM(24,32) RIGHT(16,36) FRONT(20,36) LEFT(24,36) BACK(28,36) -->
+  <rect x="20" y="32" width="4" height="4" fill="#2A2A50"/>
+  <rect x="24" y="32" width="4" height="4" fill="#1F1F3C"/>
+  <rect x="16" y="36" width="4" height="12" fill="#232345"/>
+  <rect x="20" y="36" width="4" height="12" fill="#3A3A6E"/>
+  <rect x="24" y="36" width="4" height="12" fill="#232345"/>
+  <rect x="28" y="36" width="4" height="12" fill="#2A2A50"/>
+
+  <!-- LEFT ARM: TOP(36,48) BOTTOM(40,48) RIGHT(32,52) FRONT(36,52) LEFT(40,52) BACK(44,52) -->
+  <rect x="36" y="48" width="4" height="4" fill="#6B4526"/>
+  <rect x="40" y="48" width="4" height="4" fill="#523318"/>
+  <rect x="32" y="52" width="4" height="12" fill="#5E3C20"/>
+  <rect x="36" y="52" width="4" height="12" fill="#9C6B3C"/>
+  <rect x="40" y="52" width="4" height="12" fill="#5E3C20"/>
+  <rect x="44" y="52" width="4" height="12" fill="#6B4526"/>
+
+  <!-- RIGHT LEG OVERLAY: TOP(4,32) BOTTOM(8,32) RIGHT(0,36) FRONT(4,36) LEFT(8,36) BACK(12,36) -->
+  <rect x="4" y="32" width="4" height="4" fill="#C0392B"/>
+  <rect x="8" y="32" width="4" height="4" fill="#92271B"/>
+  <rect x="0" y="36" width="4" height="12" fill="#A02E21"/>
+  <rect x="4" y="36" width="4" height="12" fill="#E04B36"/>
+  <rect x="8" y="36" width="4" height="12" fill="#A02E21"/>
+  <rect x="12" y="36" width="4" height="12" fill="#C0392B"/>
+
+  <!-- BODY OVERLAY: TOP(20,48) BOTTOM(28,48) RIGHT(16,52) FRONT(20,52) LEFT(28,52) BACK(32,52) -->
+  <rect x="20" y="48" width="8" height="4" fill="#8E44AD"/>
+  <rect x="28" y="48" width="8" height="4" fill="#6C3483"/>
+  <rect x="16" y="52" width="4" height="12" fill="#7D3C98"/>
+  <rect x="20" y="52" width="8" height="12" fill="#B057C9"/>
+  <rect x="28" y="52" width="4" height="12" fill="#7D3C98"/>
+  <rect x="32" y="52" width="8" height="12" fill="#8E44AD"/>
+
+  <!-- LEFT ARM OVERLAY: TOP(52,48) BOTTOM(56,48) RIGHT(48,52) FRONT(52,52) LEFT(56,52) BACK(60,52) -->
+  <rect x="52" y="48" width="4" height="4" fill="#C0392B"/>
+  <rect x="56" y="48" width="4" height="4" fill="#92271B"/>
+  <rect x="48" y="52" width="4" height="12" fill="#A02E21"/>
+  <rect x="52" y="52" width="4" height="12" fill="#E04B36"/>
+  <rect x="56" y="52" width="4" height="12" fill="#A02E21"/>
+  <rect x="60" y="52" width="4" height="12" fill="#C0392B"/>
+
+  <!-- LEFT LEG OVERLAY: TOP(4,48) BOTTOM(8,48) RIGHT(0,52) FRONT(4,52) LEFT(8,52) BACK(12,52) -->
+  <rect x="4" y="48" width="4" height="4" fill="#1F6E43"/>
+  <rect x="8" y="48" width="4" height="4" fill="#155030"/>
+  <rect x="0" y="52" width="4" height="12" fill="#196039"/>
+  <rect x="4" y="52" width="4" height="12" fill="#2E9B60"/>
+  <rect x="8" y="52" width="4" height="12" fill="#196039"/>
+  <rect x="12" y="52" width="4" height="12" fill="#1F6E43"/>
+
+  <!-- LEFT LEG OVERLAY: TOP(36,16) BOTTOM(40,16) RIGHT(32,20) FRONT(36,20) LEFT(40,20) BACK(44,20) -->
+  <rect x="36" y="16" width="4" height="4" fill="#1F6E43"/>
+  <rect x="40" y="16" width="4" height="4" fill="#155030"/>
+  <rect x="32" y="20" width="4" height="12" fill="#196039"/>
+  <rect x="36" y="20" width="4" height="12" fill="#2E9B60"/>
+  <rect x="40" y="20" width="4" height="12" fill="#196039"/>
+  <rect x="44" y="20" width="4" height="12" fill="#1F6E43"/>
+
+  <!-- RIGHT ARM OVERLAY: TOP(44,32) BOTTOM(48,32) RIGHT(40,36) FRONT(44,36) LEFT(48,36) BACK(52,36) -->
+  <rect x="44" y="32" width="4" height="4" fill="#8E44AD"/>
+  <rect x="48" y="32" width="4" height="4" fill="#6C3483"/>
+  <rect x="40" y="36" width="4" height="12" fill="#7D3C98"/>
+  <rect x="44" y="36" width="4" height="12" fill="#B057C9"/>
+  <rect x="48" y="36" width="4" height="12" fill="#7D3C98"/>
+  <rect x="52" y="36" width="4" height="12" fill="#8E44AD"/>
+
+  <!-- RIGHT LEG OVERLAY: TOP(36,48) BOTTOM(40,48) RIGHT(32,52) FRONT(36,52) LEFT(40,52) BACK(44,52) -->
+  <rect x="36" y="48" width="4" height="4" fill="#B8860B"/>
+  <rect x="40" y="48" width="4" height="4" fill="#8A6508"/>
+  <rect x="32" y="52" width="4" height="12" fill="#9C7509"/>
+  <rect x="36" y="52" width="4" height="12" fill="#DBA514"/>
+  <rect x="40" y="52" width="4" height="12" fill="#9C7509"/>
+  <rect x="44" y="52" width="4" height="12" fill="#B8860B"/>
+</svg>
